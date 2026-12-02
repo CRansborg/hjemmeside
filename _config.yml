@@ -17,10 +17,9 @@ lang: da_DK
 locale: da_DK
 timezone: Europe/Copenhagen
 
-# Indtil domænet mugar.dk peger hertil, ligger siden på GitHubs adresse.
-# Når DNS er sat op: url: "https://mugar.dk" og baseurl: ""
-url: "https://cransborg.github.io"
-baseurl: "/hjemmeside"
+# Siden ligger på domænet mugar.dk (se også filen CNAME)
+url: "https://mugar.dk"
+baseurl: ""
 
 # Billedet LinkedIn viser, når en side eller artikel deles
 defaults:

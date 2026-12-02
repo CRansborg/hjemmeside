@@ -32,13 +32,6 @@ Personlig hjemmeside og blog for Claus S. Ransborg. Siden bygges automatisk af G
 
 Et udkast flyttes fra `_drafts/` til `_posts/` og får dato foran navnet, når det skal offentliggøres.
 
-## Når domænet skal på
+## Domæne
 
-Når DNS hos Simply peger på GitHub, ændres i `_config.yml`:
-
-```
-url: "https://mugar.dk"
-baseurl: ""
-```
-
-og filen `CNAME` oprettes med indholdet `mugar.dk`.
+Siden ligger på https://mugar.dk. Domænet er registreret hos Simply.com, hvor DNS peger på GitHub Pages med fire A-poster til 185.199.108-111.153 og en CNAME-post fra www til cransborg.github.io. Filen `CNAME` fortæller GitHub, hvilket domæne siden hører til.
