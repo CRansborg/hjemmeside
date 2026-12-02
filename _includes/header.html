@@ -1,0 +1,13 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true">CR</span>
+      <span class="brand-name">{{ site.author.name }}</span>
+    </a>
+    <nav class="nav" aria-label="Hovedmenu">
+      <a href="{{ '/artikler/' | relative_url }}"{% if page.url contains '/artikler/' %} aria-current="page"{% endif %}>Artikler</a>
+      <a href="{{ '/om/' | relative_url }}"{% if page.url == '/om/' %} aria-current="page"{% endif %}>Om mig</a>
+      {% if site.author.linkedin != "" %}<a class="nav-cta" href="{{ site.author.linkedin }}" rel="me noopener" target="_blank">LinkedIn</a>{% endif %}
+    </nav>
+  </div>
+</header>

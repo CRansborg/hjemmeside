@@ -1,0 +1,28 @@
+---
+layout: default
+title: Artikler
+description: Alle artikler af Claus S. Ransborg om økonomistyring, strategi og drift.
+---
+<div class="wrap narrow page">
+  <header class="page-head">
+    <h1>Artikler</h1>
+    <p class="lead">Refleksioner fra hverdagen som CFO. Mange af dem er også delt på LinkedIn, hvor du er velkommen til at tage diskussionen.</p>
+  </header>
+  {% if site.posts.size > 0 %}
+    {% assign aar = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+    {% for gruppe in aar %}
+      <h2 class="year">{{ gruppe.name }}</h2>
+      <ul class="list">
+      {% for post in gruppe.items %}
+        <li>
+          <p class="meta">{% include dato.html d=post.date %}</p>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 30 }}</p>
+        </li>
+      {% endfor %}
+      </ul>
+    {% endfor %}
+  {% else %}
+    <p class="empty">De første artikler er på vej.</p>
+  {% endif %}
+</div>

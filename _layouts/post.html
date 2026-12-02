@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- assign ord = content | number_of_words -%}
+{%- assign min = ord | plus: 179 | divided_by: 180 | at_least: 1 -%}
+<article class="wrap narrow post">
+  <header class="page-head">
+    <p class="meta"><a href="{{ '/artikler/' | relative_url }}">Artikler</a> · {% include dato.html d=page.date %} · {{ min }} min. læsning</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+  <footer class="post-foot">
+    <div class="author">
+      <span class="brand-mark big" aria-hidden="true">CR</span>
+      <div>
+        <p class="author-name">{{ site.author.name }}</p>
+        <p class="author-title">{{ site.tagline }}</p>
+      </div>
+    </div>
+    <div class="post-actions">
+      {% if page.linkedin and page.linkedin != "" %}<a class="button" href="{{ page.linkedin }}" target="_blank" rel="noopener">Diskutér på LinkedIn</a>{% endif %}
+      <a class="button ghost" href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | uri_escape }}" target="_blank" rel="noopener">Del artiklen</a>
+    </div>
+  </footer>
+</article>

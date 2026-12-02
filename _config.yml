@@ -1,0 +1,49 @@
+# ------------------------------------------------------------
+# Indstillinger for hjemmesiden
+# Ret navn, titel og LinkedIn her. Resten af siden henter herfra.
+# ------------------------------------------------------------
+title: Claus S. Ransborg
+tagline: CFO med blik for hele forretningen
+description: >-
+  Artikler og refleksioner om økonomistyring, strategi og drift i
+  mellemstore B2B-virksomheder, skrevet af CFO Claus S. Ransborg.
+author:
+  name: Claus S. Ransborg
+  title: CFO
+  linkedin: ""        # fx https://www.linkedin.com/in/dit-navn/
+  email: ""           # lad stå tom, hvis mailen ikke skal vises offentligt
+
+lang: da_DK
+locale: da_DK
+timezone: Europe/Copenhagen
+
+# Indtil domænet mugar.dk peger hertil, ligger siden på GitHubs adresse.
+# Når DNS er sat op: url: "https://mugar.dk" og baseurl: ""
+url: "https://cransborg.github.io"
+baseurl: "/hjemmeside"
+
+# Billedet LinkedIn viser, når en side eller artikel deles
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/deling.png
+permalink: /artikler/:year/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

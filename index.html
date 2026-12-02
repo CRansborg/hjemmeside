@@ -1,0 +1,41 @@
+---
+layout: default
+title: Claus S. Ransborg
+---
+<section class="hero wrap">
+  <p class="eyebrow">{{ site.author.title }} · B2B · Produktion</p>
+  <h1>Økonomi, der flytter forretningen.</h1>
+  <p class="lead">Jeg er CFO i en mellemstor B2B-virksomhed, hvor økonomifunktionen ikke kun tæller. Den er med til at drive salg, supply chain, HR og strategi. Her skriver jeg om, hvordan det gøres i praksis.</p>
+  <div class="actions">
+    <a class="button" href="{{ '/artikler/' | relative_url }}">Læs artiklerne</a>
+    <a class="button ghost" href="{{ '/om/' | relative_url }}">Om mig</a>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="section-head"><h2>Det skriver jeg om</h2></div>
+  <div class="grid two">
+    <div class="focus"><span class="num">01</span><h3>Strategi og retning</h3><p>Fra mål og budget til de beslutninger, der faktisk ændrer kursen. Strategi, der kan regnes hjem.</p></div>
+    <div class="focus"><span class="num">02</span><h3>Styring og controlling</h3><p>Ledelsesrapportering, likviditet og nøgletal, der giver ledelse og bestyrelse et klart billede.</p></div>
+    <div class="focus"><span class="num">03</span><h3>Hele forretningen</h3><p>Salg, supply chain, HR og jura set fra økonomistolen. Hvor tallene møder hverdagen.</p></div>
+    <div class="focus"><span class="num">04</span><h3>AI og digitalisering</h3><p>Hvordan en lille økonomifunktion bruger automatisering og AI til at nå mere med de samme folk.</p></div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="section-head">
+    <h2>Seneste artikler</h2>
+    {% if site.posts.size > 0 %}<a href="{{ '/artikler/' | relative_url }}">Alle artikler →</a>{% endif %}
+  </div>
+  {% if site.posts.size > 0 %}
+  <div class="grid">
+    {% for post in site.posts limit:3 %}{% include artikelkort.html post=post %}{% endfor %}
+  </div>
+  {% else %}
+  <p class="empty">De første artikler er på vej.</p>
+  {% endif %}
+</section>
+
+<section class="section wrap narrow">
+  <blockquote class="quote"><p>Den bedste CFO er ikke den, der siger nej til flest ting. Det er den, der gør det tydeligt, hvad et ja koster, og hvad det giver.</p></blockquote>
+</section>

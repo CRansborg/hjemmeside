@@ -1,0 +1,10 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© {{ 'now' | date: "%Y" }} {{ site.author.name }}</p>
+    <p class="footer-links">
+      {% if site.author.linkedin != "" %}<a href="{{ site.author.linkedin }}" rel="me noopener" target="_blank">LinkedIn</a>{% endif %}
+      {% if site.author.email != "" %}<a href="mailto:{{ site.author.email }}">Mail</a>{% endif %}
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </p>
+  </div>
+</footer>
