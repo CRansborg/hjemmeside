@@ -1,0 +1,59 @@
+# Instruktioner for hjemmesiden mugar.dk
+
+Læs denne fil, før du ændrer noget i repositoriet. Skriv altid til ejeren på dansk.
+
+## Formål
+
+Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2B-produktionsvirksomhed. Siden skal tiltrække headhuntere og styrke hans faglige profil gennem artikler, som også deles på LinkedIn.
+
+## Diskretion (vigtigt)
+
+- Siden må aldrig sige, at Claus søger nyt job. Tonen er faglig "thought leadership".
+- Arbejdsgiveren nævnes ikke ved navn. Skriv "en mellemstor dansk B2B-virksomhed inden for industriel produktion".
+- Ingen interne tal, kundenavne, medarbejdernavne eller fortrolige forhold fra arbejdsgiveren i artikler.
+- Claus' private mailadresse må ikke stå på siden. Kontakt sker via LinkedIn.
+- Opfind aldrig erfaring, titler, uddannelser eller resultater. Spørg hellere.
+
+## Teknik
+
+- Jekyll-site, bygget automatisk af GitHub Pages fra grenen `main` (build type: legacy). Der er ingen GitHub Actions-workflow.
+- Plugins: jekyll-seo-tag, jekyll-feed, jekyll-sitemap. Kun plugins, som GitHub Pages understøtter, må bruges.
+- Domæne: mugar.dk via filen `CNAME`. DNS ligger hos Simply.com: fire A-poster til 185.199.108.153, .109, .110 og .111 samt CNAME `www` til `cransborg.github.io`. Domænet har ingen mail.
+- `_config.yml` styrer navn, titel, LinkedIn-link (`author.linkedin`) og mail (`author.email`, skal være tom).
+- Design: `assets/css/style.css`. Farver som CSS-variabler i `:root` med mørk tilstand. Skrifttyper Fraunces (overskrifter) og Inter (brødtekst).
+- Delingsbillede til LinkedIn: `assets/img/deling.png` (1200 x 630), sat som standard via `defaults` i `_config.yml`.
+- Datoer vises på dansk via `_includes/dato.html`. Læsetid beregnes ved 180 ord pr. minut.
+
+## Artikler
+
+- Udgivne artikler: `_posts/ÅÅÅÅ-MM-DD-kort-titel.md`. Udkast: `_drafts/kort-titel.md` (vises ikke på siden).
+- Front matter:
+
+  ```
+  ---
+  layout: post
+  title: "Titel"
+  description: "En til to sætninger til oversigt og deling."
+  linkedin: ""   # link til LinkedIn-opslaget, når artiklen er delt
+  ---
+  ```
+
+- Sprog: dansk, i første person, menneskelig og konkret tone. Korte afsnit, mellemrubrikker med `##`, gerne en afsluttende spørgsmål til læseren.
+- Brug skillen `danish-cfo-linkedin-content`, hvis den findes, når Claus beder om nye artikler eller LinkedIn-opslag.
+- Udgiv aldrig et udkast uden Claus' udtrykkelige godkendelse.
+- Arbejdsgang: udgiv på hjemmesiden først, del derefter på LinkedIn med link, og indsæt LinkedIn-linket i artiklens `linkedin`-felt bagefter.
+
+## Arbejdsgang ved ændringer
+
+1. Byg og test lokalt: `jekyll build --drafts -d <scratchpad>/site` (gem `jekyll` med `gem install 'jekyll:~>3.10' jekyll-seo-tag jekyll-feed jekyll-sitemap kramdown-parser-gfm webrick`, hvis det mangler).
+2. Tjek siden i browseren på computer og mobil (bredde 390) og i mørk tilstand. Ingen vandret scroll.
+3. Commit og push direkte til `main`. Det er sådan siden udgives.
+4. Følg byggeriet med `gh api repos/CRansborg/hjemmeside/actions/runs` til "pages build and deployment" er `completed success`.
+5. Sessionen kan ikke selv åbne mugar.dk eller GitHub Pages-indstillingerne. Bed Claus tjekke resultatet i browseren.
+
+## Åbne punkter
+
+- LinkedIn-link mangler i `_config.yml`.
+- Udkastet `_drafts/cfo-rollen-er-ikke-en-tal-rolle.md` afventer Claus' godkendelse.
+- Teksten på `om/index.md` afventer Claus' gennemlæsning.
+- Overvej på sigt et domæne med Claus' navn, som headhuntere lettere finder.
