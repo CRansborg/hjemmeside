@@ -2,9 +2,12 @@
 layout: default
 ---
 <div class="wrap narrow page">
-  <header class="page-head">
-    <h1>{{ page.title }}</h1>
-    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+  <header class="page-head{% if page.foto %} with-foto{% endif %}">
+    {% if page.foto %}<img class="page-foto" src="{{ page.foto | relative_url }}" alt="{{ page.foto_alt | default: '' }}" width="570" height="712">{% endif %}
+    <div>
+      <h1>{{ page.title }}</h1>
+      {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+    </div>
   </header>
   <div class="prose">
     {{ content }}

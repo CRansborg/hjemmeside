@@ -4,6 +4,8 @@ title: Om mig
 lead: CFO med ansvar, der rækker langt ud over økonomiafdelingen.
 description: Claus S. Ransborg er CFO i en mellemstor B2B-virksomhed med ansvar for økonomi, controlling og tæt involvering i salg, supply chain, HR og jura.
 permalink: /om/
+foto: /assets/img/portraet.jpg
+foto_alt: Portræt af Claus S. Ransborg
 ---
 
 Jeg er CFO i en mellemstor dansk B2B-virksomhed inden for industriel produktion. I en virksomhed af den størrelse er CFO-rollen bred. Jeg har ansvaret for økonomi, finans og controlling, og jeg er tæt involveret i salg, supply chain, HR og de juridiske sider af forretningen.

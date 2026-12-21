@@ -25,6 +25,7 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 - Billeder hentes direkte fra Unsplash (`images.unsplash.com`, fri licens) og ligger ikke i repositoriet. Adresserne står i `index.html` og i artiklernes `foto`-felt.
 - En artikel får billede på forsiden med `foto: "https://images.unsplash.com/photo-..."` i front matter (adressen uden parametre). Uden `foto` vises et felt med CR-mærket. Feltet hedder ikke `image`, fordi det styrer delingsbilledet.
 - Logo: CR-monogrammet og navnet i sidens skrifttype (sidehoved, `assets/img/favicon.svg` og delingsbilledet). Den tegnede avatar `assets/img/avatar.jpg` er Claus' signatur i forfatterboksen under artikler (`_layouts/post.html`). Den bruges ikke som logo eller ikon.
+- Portræt: `assets/img/portraet.jpg` vises på `om/index.md` (felterne `foto` og `foto_alt`) og i "Om mig" på forsiden. Det er et udsnit. Originalen viser en skærm med resultat, cash flow og en risikoliste i baggrunden, og den del må ikke komme på siden (se Diskretion).
 - Delingsbillede til LinkedIn: `assets/img/deling.png` (1200 x 630), sat som standard via `defaults` i `_config.yml`.
 - Datoer vises på dansk via `_includes/dato.html`. Læsetid beregnes ved 180 ord pr. minut.
 
@@ -58,7 +59,6 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 ## Åbne punkter
 
 - LinkedIn-link mangler i `_config.yml`.
-- Portrætfoto til "Om mig" mangler. Claus uploader et foto, som skal ind på `om/index.md` og i "Om mig" på forsiden.
 - Nyhedsbrev og søgning fra designudkastet er ikke bygget, fordi de kræver en mailtjeneste og en søgefunktion.
 - Nye artikler bør have et `foto`, når de udgives, så de får billede på forsiden.
 - Udkastet `_drafts/cfo-rollen-er-ikke-en-tal-rolle.md` afventer Claus' godkendelse.
