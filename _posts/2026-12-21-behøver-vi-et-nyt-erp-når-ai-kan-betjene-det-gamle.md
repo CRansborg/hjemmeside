@@ -3,6 +3,7 @@ layout: post
 title: "Behøver vi et nyt ERP, når AI kan betjene det gamle?"
 description: "AI kan nu styre en computer med tale og gør det hurtigt. Det ændrer regnestykket for ældre ERP-systemer, men ikke så meget, som man kunne tro."
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
+foto: "https://images.unsplash.com/photo-1766941234615-ffc4cf1e029e"
 ---
 
 Midt i december lancerede OpenAI en funktion, der lader AI styre en computer i realtid. Man siger, hvad man vil have gjort, og AI'en ser skærmen, flytter markøren, klikker og skriver. Ifølge OpenAI er den over ti gange hurtigere end deres tidligere løsning.

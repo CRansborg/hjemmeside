@@ -2,40 +2,76 @@
 layout: default
 title: Claus S. Ransborg
 ---
-<section class="hero wrap">
-  <p class="eyebrow">{{ site.author.title }} · B2B · Produktion</p>
-  <h1>Økonomi, der flytter forretningen.</h1>
-  <p class="lead">Jeg er CFO i en mellemstor B2B-virksomhed, hvor økonomifunktionen ikke kun tæller. Den er med til at drive salg, supply chain, HR og strategi. Her skriver jeg om, hvordan det gøres i praksis.</p>
-  <div class="actions">
-    <a class="button" href="{{ '/artikler/' | relative_url }}">Læs artiklerne</a>
-    <a class="button ghost" href="{{ '/om/' | relative_url }}">Om mig</a>
-  </div>
+<div class="wrap mosaic">
+  <section class="tile tile-hero">
+    <img class="tile-img" src="https://images.unsplash.com/photo-1695603414659-4d573962b517?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" srcset="https://images.unsplash.com/photo-1695603414659-4d573962b517?auto=format&amp;fit=crop&amp;w=700&amp;q=70 700w, https://images.unsplash.com/photo-1695603414659-4d573962b517?auto=format&amp;fit=crop&amp;w=1200&amp;q=70 1200w" sizes="(max-width: 860px) 100vw, 540px" alt="" fetchpriority="high">
+    <p class="chip">{{ site.author.title }} · B2B · Produktion</p>
+    <h1>Økonomi, der flytter forretningen.</h1>
+    <p class="tile-lead">Jeg er CFO i en mellemstor B2B-virksomhed, hvor økonomifunktionen ikke kun tæller. Den er med til at drive salg, supply chain, HR og strategi. Her skriver jeg om, hvordan det gøres i praksis.</p>
+    <div class="actions">
+      <a class="button light" href="{{ '/artikler/' | relative_url }}">Læs artiklerne</a>
+      <a class="button outline" href="{{ '/om/' | relative_url }}">Om mig</a>
+    </div>
+  </section>
+
+  <section class="mosaic-list" aria-labelledby="seneste">
+    <h2 class="sr-only" id="seneste">Seneste artikler</h2>
+    {% if site.posts.size > 0 %}
+    {% for post in site.posts limit:3 %}{% include artikelraekke.html post=post %}{% endfor %}
+    {% else %}
+    <p class="empty">De første artikler er på vej.</p>
+    {% endif %}
+  </section>
+</div>
+
+<section class="section wrap">
+  <figure class="band">
+    <figcaption class="band-label">Udgangspunktet</figcaption>
+    <blockquote><p>Den bedste CFO er ikke den, der siger nej til flest ting. Det er den, der gør det tydeligt, hvad et ja koster, og hvad det giver.</p></blockquote>
+  </figure>
 </section>
 
 <section class="section wrap">
   <div class="section-head"><h2>Det skriver jeg om</h2></div>
-  <div class="grid two">
-    <div class="focus"><span class="num">01</span><h3>Strategi og retning</h3><p>Fra mål og budget til de beslutninger, der faktisk ændrer kursen. Strategi, der kan regnes hjem.</p></div>
-    <div class="focus"><span class="num">02</span><h3>Styring og controlling</h3><p>Ledelsesrapportering, likviditet og nøgletal, der giver ledelse og bestyrelse et klart billede.</p></div>
-    <div class="focus"><span class="num">03</span><h3>Hele forretningen</h3><p>Salg, supply chain, HR og jura set fra økonomistolen. Hvor tallene møder hverdagen.</p></div>
-    <div class="focus"><span class="num">04</span><h3>AI og digitalisering</h3><p>Hvordan en lille økonomifunktion bruger automatisering og AI til at nå mere med de samme folk.</p></div>
+  <div class="tiles">
+    <div class="tile">
+      <img class="tile-img" src="https://images.unsplash.com/photo-1772096168501-44a92c1b6929?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="" loading="lazy">
+      <span class="num">01</span><h3>Strategi og retning</h3><p>Fra mål og budget til de beslutninger, der faktisk ændrer kursen. Strategi, der kan regnes hjem.</p>
+    </div>
+    <div class="tile">
+      <img class="tile-img" src="https://images.unsplash.com/photo-1779729686198-117c1307894d?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="" loading="lazy">
+      <span class="num">02</span><h3>Styring og controlling</h3><p>Ledelsesrapportering, likviditet og nøgletal, der giver ledelse og bestyrelse et klart billede.</p>
+    </div>
+    <div class="tile">
+      <img class="tile-img" src="https://images.unsplash.com/photo-1697698532634-ea59b636ccea?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="" loading="lazy">
+      <span class="num">03</span><h3>Hele forretningen</h3><p>Salg, supply chain, HR og jura set fra økonomistolen. Hvor tallene møder hverdagen.</p>
+    </div>
+    <div class="tile">
+      <img class="tile-img" src="https://images.unsplash.com/photo-1716191299980-a6e8827ba10b?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="" loading="lazy">
+      <span class="num">04</span><h3>AI og digitalisering</h3><p>Hvordan en lille økonomifunktion bruger automatisering og AI til at nå mere med de samme folk.</p>
+    </div>
   </div>
 </section>
 
+{% if site.posts.size > 3 %}
 <section class="section wrap">
   <div class="section-head">
-    <h2>Seneste artikler</h2>
-    {% if site.posts.size > 0 %}<a href="{{ '/artikler/' | relative_url }}">Alle artikler →</a>{% endif %}
+    <h2>Flere artikler</h2>
+    <a href="{{ '/artikler/' | relative_url }}">Alle artikler →</a>
   </div>
-  {% if site.posts.size > 0 %}
   <div class="grid">
-    {% for post in site.posts limit:3 %}{% include artikelkort.html post=post %}{% endfor %}
+    {% for post in site.posts limit:3 offset:3 %}{% include artikelkort.html post=post %}{% endfor %}
   </div>
-  {% else %}
-  <p class="empty">De første artikler er på vej.</p>
-  {% endif %}
 </section>
+{% endif %}
 
-<section class="section wrap narrow">
-  <blockquote class="quote"><p>Den bedste CFO er ikke den, der siger nej til flest ting. Det er den, der gør det tydeligt, hvad et ja koster, og hvad det giver.</p></blockquote>
+<section class="section wrap">
+  <div class="about">
+    <p class="eyebrow">Om mig</p>
+    <h2>{{ site.tagline }}</h2>
+    <p class="lead">Jeg er stærk i strategien, men jeg er lige så meget til stede i driften. Jeg tror på, at de bedste løsninger opstår, når man tør gentænke problemet i stedet for at lappe på den løsning, man allerede har.</p>
+    <div class="actions">
+      <a class="button" href="{{ '/om/' | relative_url }}">Læs mere om mig</a>
+    </div>
+  </div>
 </section>

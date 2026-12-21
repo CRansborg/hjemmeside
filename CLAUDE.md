@@ -21,6 +21,9 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 - Domæne: mugar.dk via filen `CNAME`. DNS ligger hos Simply.com: fire A-poster til 185.199.108.153, .109, .110 og .111 samt CNAME `www` til `cransborg.github.io`. Domænet har ingen mail.
 - `_config.yml` styrer navn, titel, LinkedIn-link (`author.linkedin`) og mail (`author.email`, skal være tom).
 - Design: `assets/css/style.css`. Farver som CSS-variabler i `:root` med mørk tilstand. Skrifttyper Fraunces (overskrifter) og Inter (brødtekst).
+- Forsiden (`index.html`) er bygget som et magasin: en stor flise med overskriften ved siden af de tre seneste artikler (`_includes/artikelraekke.html`), et citatbånd, fire temafliser, "Flere artikler" (artikel 4 til 6) og "Om mig".
+- Billeder hentes direkte fra Unsplash (`images.unsplash.com`, fri licens) og ligger ikke i repositoriet. Adresserne står i `index.html` og i artiklernes `foto`-felt.
+- En artikel får billede på forsiden med `foto: "https://images.unsplash.com/photo-..."` i front matter (adressen uden parametre). Uden `foto` vises et felt med CR-mærket. Feltet hedder ikke `image`, fordi det styrer delingsbilledet.
 - Delingsbillede til LinkedIn: `assets/img/deling.png` (1200 x 630), sat som standard via `defaults` i `_config.yml`.
 - Datoer vises på dansk via `_includes/dato.html`. Læsetid beregnes ved 180 ord pr. minut.
 
@@ -54,6 +57,8 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 ## Åbne punkter
 
 - LinkedIn-link mangler i `_config.yml`.
+- Portrætfoto til "Om mig" mangler. Nyhedsbrev og søgning fra designudkastet er ikke bygget, fordi de kræver en mailtjeneste og en søgefunktion.
+- Nye artikler bør have et `foto`, når de udgives, så de får billede på forsiden.
 - Udkastet `_drafts/cfo-rollen-er-ikke-en-tal-rolle.md` afventer Claus' godkendelse.
 - Teksten på `om/index.md` afventer Claus' gennemlæsning.
 - Overvej på sigt et domæne med Claus' navn, som headhuntere lettere finder.

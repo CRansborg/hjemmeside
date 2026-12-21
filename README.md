@@ -27,6 +27,8 @@ Personlig hjemmeside og blog for Claus S. Ransborg. Siden bygges automatisk af G
    ---
    ```
 
+   Vil du have et billede til artiklen på forsiden, så tilføj linjen `foto: "https://images.unsplash.com/photo-..."` under `linkedin`. Uden linjen vises et felt med CR-mærket.
+
 3. Skriv artiklen nedenunder i almindelig tekst. `## Overskrift` giver en mellemrubrik, og `- punkt` giver en punktliste.
 4. Gem ændringen. Siden er opdateret efter et par minutter.
 

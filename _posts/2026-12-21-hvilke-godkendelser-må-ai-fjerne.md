@@ -3,6 +3,7 @@ layout: post
 title: "Hvilke godkendelser må AI fjerne?"
 description: "Gamle processer bremser gevinsten ved AI, og mange godkendelser kan fjernes. Men nogle af dem er ikke bureaukrati. De er kontroller, og man skal kende forskel."
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
+foto: "https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79"
 ---
 
 Anders Bæk skrev for nylig, at virksomhedernes gamle processer bremser gevinsten ved AI. Opgaverne går hurtigere, men ventetiden mellem dem er den samme. Hans råd var at kortlægge flaskehalsene og spørge ved hver enkelt, om en godkendelse eller en overlevering kan fjernes.
