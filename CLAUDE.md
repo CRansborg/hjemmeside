@@ -46,6 +46,7 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 - Sprog: dansk, i første person, menneskelig og konkret tone. Korte afsnit, mellemrubrikker med `##`, gerne en afsluttende spørgsmål til læseren.
 - Brug skillen `danish-cfo-linkedin-content`, hvis den findes, når Claus beder om nye artikler eller LinkedIn-opslag.
 - Udgiv aldrig et udkast uden Claus' udtrykkelige godkendelse.
+- Flere artikler på samme dag: styr rækkefølgen med `date: ÅÅÅÅ-MM-DD TT:MM:SS +0100` i front matter. Seneste klokkeslæt står øverst på forsiden. Klokkeslættet må ikke ligge i fremtiden, for så springer Jekyll artiklen over.
 - Arbejdsgang: udgiv på hjemmesiden først, del derefter på LinkedIn med link, og indsæt LinkedIn-linket i artiklens `linkedin`-felt bagefter.
 
 ## Arbejdsgang ved ændringer
@@ -62,6 +63,6 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 - Nyhedsbrev og søgning fra designudkastet er ikke bygget, fordi de kræver en mailtjeneste og en søgefunktion.
 - Nye artikler bør have et `foto`, når de udgives, så de får billede på forsiden.
 - Udkastet `_drafts/cfo-rollen-er-ikke-en-tal-rolle.md` afventer Claus' godkendelse.
-- Seks udkast om udviklingen i AI-modellerne afventer Claus' godkendelse: `hvad-kan-ai-modellerne-nu`, `claude-eller-chatgpt-forskellen-er-blevet-lille`, `den-store-model-til-planen`, `modellerne-flytter-sig-hurtigere-end-organisationen`, `ai-kan-arbejde-natten-igennem` og `ai-til-fast-pris-er-en-rabat`. De bygger på Ruben Hassids nyhedsbrev How to AI og primære kilder. Tjek tal og modelnavne igen ved udgivelse, fordi de ændrer sig hurtigt.
+- De seks artikler om AI-modellerne fra 22. december 2026 mangler link i `linkedin`-feltet, indtil Claus har delt dem på LinkedIn. Tal og modelnavne i dem bliver hurtigt gamle.
 - Teksten på `om/index.md` afventer Claus' gennemlæsning.
 - Overvej på sigt et domæne med Claus' navn, som headhuntere lettere finder.

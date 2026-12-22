@@ -2,14 +2,16 @@
 layout: post
 title: "Modellerne flytter sig hurtigere end organisationen"
 description: "Anthropic har interviewet 58 virksomheder om, hvor AI skaber værdi. Svaret handler mindre om modellerne og mere om roller, processer og medarbejdere, der beholder gevinsten selv."
+date: 2026-12-22 18:00:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
+foto: "https://images.unsplash.com/photo-1431540015161-0bf868a2d407"
 ---
 
 Der kommer en ny og bedre AI-model omtrent hver måned. Senest lancerede Anthropic to nye den 21. december.
 
 Spørgsmålet for en virksomhed er et andet: Bliver vi bedre i samme tempo?
 
-Anthropics økonomer offentliggjorde i november en undersøgelse, der giver et ærligt bud. Jeg fandt den gennem Ruben Hassids nyhedsbrev How to AI, og den er værd at læse for alle, der har ansvar for økonomi eller HR.
+Anthropics økonomer offentliggjorde i november en undersøgelse, der giver et ærligt bud. Ruben Hassid har omtalt den i sit nyhedsbrev How to AI, og den er værd at læse for alle, der har ansvar for økonomi eller HR.
 
 Først forbeholdene. Undersøgelsen bygger på 66 interviews i 58 amerikanske virksomheder. De er alle kunder hos Anthropic, og udvalget er ikke repræsentativt. Det er kvalitative samtaler, ikke målinger. Den skal læses som et billede af, hvad de første erfaringer ser ud til at være.
 

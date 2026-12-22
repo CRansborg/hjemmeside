@@ -2,7 +2,9 @@
 layout: post
 title: "Claude eller ChatGPT? Forskellen er blevet lille"
 description: "Førstepladsen blandt AI-modellerne skifter fra måned til måned, og afstanden er få point. Valget af platform bør derfor hvile på andet end, hvem der fører lige nu."
+date: 2026-12-22 18:03:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
+foto: "https://images.unsplash.com/photo-1519401706-5cf17f6e70de"
 ---
 
 Skal vi vælge Claude, ChatGPT eller Gemini? Det spørgsmål fylder meget, når en virksomhed skal i gang med AI. Mange leder efter svaret på en rangliste.

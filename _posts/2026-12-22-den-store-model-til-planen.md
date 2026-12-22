@@ -2,7 +2,9 @@
 layout: post
 title: "Den store model til planen, den mindre til arbejdet"
 description: "AI-udbyderne sælger ikke én model, men en hel prisliste. Mellem top og bund er der en faktor 80, og det gør modelvalg til almindelig økonomistyring."
+date: 2026-12-22 18:01:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
+foto: "https://images.unsplash.com/photo-1762146828422-50a8bd416d3c"
 ---
 
 Når vi siger "Claude" eller "ChatGPT", lyder det som ét produkt. Det er det ikke. Bag navnet ligger en familie af modeller med hver sin pris, og forskellen er større, end de fleste tror.

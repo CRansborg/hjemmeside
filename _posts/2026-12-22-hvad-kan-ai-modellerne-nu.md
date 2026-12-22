@@ -2,14 +2,16 @@
 layout: post
 title: "Hvad kan AI-modellerne nu? To målinger, en CFO bør kende"
 description: "To målinger viser, hvor hurtigt AI-modellerne rykker. Begge tal er lette at misforstå, og det er forbeholdene, der er nyttige i en økonomifunktion."
+date: 2026-12-22 18:04:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
+foto: "https://images.unsplash.com/photo-1758873263563-5ba4aa330799"
 ---
 
-I oktober 2025 kunne den bedste AI-agent løse 2,5 % af en bunke rigtige freelanceopgaver så godt, at en kunde ville godtage dem. I november 2026 oplyser Anthropic, at deres nyeste model klarer 41,3 % af de samme opgaver.
+I oktober 2025 kunne den bedste AI-agent løse 2,5 % af en bunke rigtige freelanceopgaver så godt, at en kunde ville godtage dem. I november 2026 oplyste Anthropic, at deres topmodel klarer 41,3 % af de samme opgaver.
 
 Det er den slags tal, der får folk til at sige, at kontorarbejdet er på vej væk. Jeg synes, tallene er vigtige. Jeg synes også, de bliver læst forkert.
 
-Jeg blev mindet om udviklingen i Ruben Hassids nyhedsbrev How to AI, hvor han i november gennemgik den nye model. Her er de to målinger, jeg selv holder øje med, og de forbehold, der følger med.
+Ruben Hassid gennemgik den nye model i sit nyhedsbrev How to AI i november. Her er de to målinger, jeg synes er værd at holde øje med, og de forbehold, der følger med.
 
 ## Måling 1: Hvor meget rigtigt arbejde kan den løse?
 

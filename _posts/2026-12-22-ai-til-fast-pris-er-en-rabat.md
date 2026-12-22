@@ -2,7 +2,9 @@
 layout: post
 title: "AI til fast pris er en rabat, andre bestemmer over"
 description: "Et AI-abonnement til en fast månedspris kan rumme forbrug for mange gange beløbet. Det er en rabat, og den, der giver den, kan ændre den igen."
+date: 2026-12-22 18:02:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
+foto: "https://images.unsplash.com/photo-1571907483086-3c0ea40cc16d"
 ---
 
 AI kan købes på to måder. Som abonnement til en fast pris pr. bruger. Eller som forbrug, hvor man betaler for den tekst, modellen læser og skriver.
