@@ -62,5 +62,6 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 - Nyhedsbrev og søgning fra designudkastet er ikke bygget, fordi de kræver en mailtjeneste og en søgefunktion.
 - Nye artikler bør have et `foto`, når de udgives, så de får billede på forsiden.
 - Udkastet `_drafts/cfo-rollen-er-ikke-en-tal-rolle.md` afventer Claus' godkendelse.
+- Seks udkast om udviklingen i AI-modellerne afventer Claus' godkendelse: `hvad-kan-ai-modellerne-nu`, `claude-eller-chatgpt-forskellen-er-blevet-lille`, `den-store-model-til-planen`, `modellerne-flytter-sig-hurtigere-end-organisationen`, `ai-kan-arbejde-natten-igennem` og `ai-til-fast-pris-er-en-rabat`. De bygger på Ruben Hassids nyhedsbrev How to AI og primære kilder. Tjek tal og modelnavne igen ved udgivelse, fordi de ændrer sig hurtigt.
 - Teksten på `om/index.md` afventer Claus' gennemlæsning.
 - Overvej på sigt et domæne med Claus' navn, som headhuntere lettere finder.

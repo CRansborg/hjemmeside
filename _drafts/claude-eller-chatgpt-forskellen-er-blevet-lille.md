@@ -22,6 +22,8 @@ Analysefirmaet Artificial Analysis samler modellernes resultater i ét indeks. S
 
 Tre udbydere, under fire måneder, og førstepladsen har skiftet flere gange. Den, der vælger platform efter førstepladsen, skal skifte hver måned.
 
+Førstepladsen afhænger også af, hvad man måler. I Anthropics egen sammenligning fra 21. december ligger Opus 5.6 øverst på jura og programmering, mens Googles Gemini 4 Neon ligger øverst på testen af forretningsprocesser med 71 % mod 63 %.
+
 ## "De er det samme"
 
 Ruben Hassid, der skriver nyhedsbrevet How to AI, tog konsekvensen i begyndelsen af december. Hans påstand er, at Claude og ChatGPT i praksis er blevet samme produkt. Funktionerne findes begge steder under forskellige navne, og de opskrifter, man har bygget det ene sted, kan flyttes til det andet.
