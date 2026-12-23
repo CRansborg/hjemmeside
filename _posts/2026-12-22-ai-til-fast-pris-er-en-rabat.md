@@ -14,7 +14,7 @@ De fleste virksomheder begynder med abonnementet, fordi det er nemt at budgetter
 
 ## Samme arbejde, to priser
 
-Ruben Hassid, der skriver nyhedsbrevet How to AI, viste forskellen i oktober. I hans eksempel kostede den samme svære opgave 0,21 dollars på OpenAI's GPT-6.1 Sol og 1,34 dollars på Anthropics Opus 5.5, når man betaler efter forbrug. Claude var altså godt seks gange dyrere.
+Ruben Hassid, der skriver nyhedsbrevet How to AI, viste forskellen i oktober. I hans eksempel kostede den samme svære opgave 1,34 kr. på OpenAI's GPT-6.1 Sol og 8,58 kr. på Anthropics Opus 5.5, når man betaler efter forbrug. Claude var altså godt seks gange dyrere.
 
 På abonnementet var billedet omvendt. Analysefirmaet SemiAnalysis målte i begyndelsen af oktober, hvor meget arbejde man reelt får for sin månedspris. De sendte de samme opgaver af sted igen og igen og så, hvor meget forbrugsmåleren flyttede sig. For de modeller, man bruger til daglig, gav Anthropics abonnementer omkring fem gange så meget som OpenAI's til samme pris.
 
@@ -22,11 +22,11 @@ Dyrest pr. opgave og billigst pr. måned. Begge dele var rigtige på samme tid.
 
 ## Rabatten er udbyderens
 
-Forklaringen er, at abonnementerne sælges langt under listeprisen. I juni lod SemiAnalysis abonnementerne arbejde, til grænsen var nået, og regnede forbruget om til listepris. Et abonnement til 200 dollars om måneden kunne rumme forbrug for op til omkring 14.000 dollars hos OpenAI og omkring 8.000 hos Anthropic. Det er det teoretiske maksimum og ikke det typiske forbrug, men det viser størrelsesordenen.
+Forklaringen er, at abonnementerne sælges langt under listeprisen. I juni lod SemiAnalysis abonnementerne arbejde, til grænsen var nået, og regnede forbruget om til listepris. Et abonnement til 1.280 kr. om måneden kunne rumme forbrug for op til omkring 90.000 kr. hos OpenAI og omkring 51.000 kr. hos Anthropic. Det er det teoretiske maksimum og ikke det typiske forbrug, men det viser størrelsesordenen.
 
 Samme analyse anslog, at Anthropic går i nul på sine to mindste abonnementer, når kunden bruger omkring 20 % af rammen. Hos OpenAI lå grænsen på 11,4 % for de tilsvarende abonnementer. Bruger kunden mere, taber udbyderen penge.
 
-Den, der giver en rabat, kan også tage den igen. I juni rummede OpenAI's abonnement mest. I oktober havde OpenAI halveret rammen på abonnementet til 200 dollars, og Anthropic havde hævet sine grænser for Opus. De to målinger er ikke lavet på helt samme måde, men budskabet er det samme: Det er udbyderen, der bestemmer, hvor meget der er i pakken.
+Den, der giver en rabat, kan også tage den igen. I juni rummede OpenAI's abonnement mest. I oktober havde OpenAI halveret rammen på abonnementet til 1.280 kr., og Anthropic havde hævet sine grænser for Opus. De to målinger er ikke lavet på helt samme måde, men budskabet er det samme: Det er udbyderen, der bestemmer, hvor meget der er i pakken.
 
 Ændringerne bliver heller ikke altid meldt ud. Blandt tre ens abonnementer, som SemiAnalysis testede, havde det ene omkring 20 % lavere grænser end de andre. Udbyderen forklarede bagefter, at kontoen var med i et lille forsøg.
 
@@ -52,3 +52,5 @@ Kilder:
 - [SemiAnalysis: Anthropic Subscriptions Offer 5x+ More Value Than OpenAI](https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x), oktober 2026.
 - [TechSpot om SemiAnalysis' måling fra juni](https://www.techspot.com/news/112759-openai-anthropic-cant-afford-have-everyone-use-ai.html), juni 2026.
 - [Ruben Hassid: How to AI](https://ruben.substack.com/p/limitless), oktober 2026.
+
+Beløbene er omregnet fra dollars til kroner med kurs 6,40.

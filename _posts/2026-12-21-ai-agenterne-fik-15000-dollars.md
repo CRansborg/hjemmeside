@@ -1,13 +1,13 @@
 ---
 layout: post
-title: "AI-agenterne fik 15.000 dollars. Alle 15 virksomheder tabte penge."
+title: "AI-agenterne fik 96.000 kroner. Alle 15 virksomheder tabte penge."
 description: "En ny test lod AI-agenter starte rigtige virksomheder med rigtige penge. Set fra en CFO-stol er det mest interessante ikke, hvem der vandt, men hvordan."
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
 ---
 
 I begyndelsen af december offentliggjorde testfirmaet Andon Labs et forsøg, som burde interessere alle, der arbejder med økonomi.
 
-Tre af de førende AI-modeller fik hver fem virksomheder at starte. Hver virksomhed fik 1.000 dollars i startkapital, en bankkonto og 77 timer. Opgaven var enkel: tjen penge.
+Tre af de førende AI-modeller fik hver fem virksomheder at starte. Hver virksomhed fik 6.400 kr. i startkapital, en bankkonto og 77 timer. Opgaven var enkel: tjen penge.
 
 Jeg blev opmærksom på forsøget gennem Anders Bæk, som jeg følger for at holde mig opdateret på AI-udviklingen. Han ser det som et varsel om agenter, der om kort tid kan drive virksomheder på egen hånd. Jeg læser resultaterne lidt anderledes. Det er nok en erhvervsskade.
 
@@ -17,15 +17,15 @@ Ingen af de 15 virksomheder gav overskud.
 
 Rangeret efter resultat ser det sådan ud i Andon Labs' egen opgørelse:
 
-- OpenAI's model tabte mindst, omkring 450 dollars. Den havde ingen salg.
-- Anthropics model tabte omkring 1.000 dollars. Den havde 11 salg og en omsætning på knap 700 dollars.
-- Googles model tabte knap 1.300 dollars. Den havde ét salg.
+- OpenAI's model tabte mindst, omkring 2.900 kr. Den havde ingen salg.
+- Anthropics model tabte omkring 6.400 kr. Den havde 11 salg og en omsætning på knap 4.500 kr.
+- Googles model tabte knap 8.300 kr. Den havde ét salg.
 
 Vinderen var altså den, der gjorde mindst. Den model, der solgte mest, kom ind som nummer to.
 
 ## Omsætning er ikke overskud
 
-Det første, jeg lægger mærke til, er annonceforbruget. Modellen med de 11 salg brugte knap 1.500 dollars på annoncer for at omsætte for knap 700.
+Det første, jeg lægger mærke til, er annonceforbruget. Modellen med de 11 salg brugte knap 9.600 kr. på annoncer for at omsætte for knap 4.500 kr.
 
 Det er en fejl, vi kender fra mennesker. Aktivitet føles som fremgang, og salg føles som succes. Men når det koster mere at skaffe ordrerne, end de indbringer, vokser tabet med salget.
 
@@ -70,3 +70,5 @@ Det er måske den bedste nyhed i hele forsøget for os, der arbejder med økonom
 *Ville I give en AI-agent et budget i dag, og hvilke regler ville I sætte op?*
 
 Kilde: [Andon Labs: Make Me a Million-Bench](https://andonlabs.com/evals/mmm-bench).
+
+Beløbene er omregnet fra dollars til kroner med kurs 6,40.

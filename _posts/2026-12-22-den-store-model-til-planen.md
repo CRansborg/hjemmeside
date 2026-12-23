@@ -16,10 +16,10 @@ For en CFO er det gode nyheder. Det betyder, at AI-omkostningen kan styres.
 
 Anthropic har i dag fire niveauer. Prisen opgøres pr. million tokens, og en token er en stump tekst, lidt mindre end et ord. Der er én pris for det, modellen læser, og en højere for det, den skriver:
 
-- Fable 5.2: 8 dollars for at læse, 40 for at skrive.
-- Opus 5.6: 4 og 20 dollars.
-- Sonnet 5.6: 2 og 10 dollars.
-- Haiku 5.5: fra 0,10 og 0,50 dollars.
+- Fable 5.2: 51,20 kr. for at læse, 256 kr. for at skrive.
+- Opus 5.6: 25,60 og 128 kr.
+- Sonnet 5.6: 12,80 og 64 kr.
+- Haiku 5.5: fra 0,64 og 3,20 kr.
 
 Mellem den dyreste og den billigste er der en faktor 80. OpenAI har bygget sin prisliste på samme måde med modellerne Astra, Sol og Luna.
 
@@ -37,11 +37,11 @@ Det ligner den måde, man bemander en opgave på. Den erfarne tilrettelægger og
 
 ## Prisen pr. token er ikke prisen pr. opgave
 
-Listepriserne falder. I september satte Anthropic prisen på Opus ned med 20 %, og OpenAI halverede samme dag prisen på to af sine modeller. I november faldt Anthropics topmodel fra 10 og 50 dollars til 8 og 40.
+Listepriserne falder. I september satte Anthropic prisen på Opus ned med 20 %, og OpenAI halverede samme dag prisen på to af sine modeller. I november faldt Anthropics topmodel fra 64 og 320 kr. til 51,20 og 256 kr.
 
 Regningen følger alligevel ikke listeprisen. Det afgørende er, hvor mange tokens modellen bruger på at løse opgaven, og det svinger meget fra model til model.
 
-Artificial Analysis har målt det. I december kostede en opgave i deres test 26,54 dollars på Fable 5.2 og 6,13 dollars på OpenAI's GPT-6.3 Astra, begge på højeste indstilling. Forskellen skyldes især, at den ene model skriver omkring seks gange så meget som den anden.
+Artificial Analysis har målt det. I december kostede en opgave i deres test omkring 170 kr. på Fable 5.2 og omkring 39 kr. på OpenAI's GPT-6.3 Astra, begge på højeste indstilling. Forskellen skyldes især, at den ene model skriver omkring seks gange så meget som den anden.
 
 Det er forskellen på timepris og timeforbrug. Den laveste timepris giver ikke nødvendigvis den laveste regning.
 
@@ -63,3 +63,5 @@ Kilder:
 - [OpenAI: GPT-6 Sol og Luna](https://openai.com/index/introducing-gpt-6-sol-and-luna), september 2026.
 - [Artificial Analysis: målingen af GPT-6.3 Astra](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence), december 2026.
 - [Ruben Hassid: How to AI](https://ruben.substack.com/p/prompt-52), november 2026.
+
+Beløbene er omregnet fra dollars til kroner med kurs 6,40.

@@ -45,6 +45,7 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
   ```
 
 - Sprog: dansk, i første person, menneskelig og konkret tone. Korte afsnit, mellemrubrikker med `##`, gerne en afsluttende spørgsmål til læseren.
+- Beløb står i danske kroner. Dollarbeløb fra kilderne omregnes med kurs 6,40 (Claus' valg 23. december 2026), og artiklen slutter med linjen "Beløbene er omregnet fra dollars til kroner med kurs 6,40." Filnavn og adresse på en udgivet artikel ændres ikke, selv om titlen gør.
 - Brug skillen `danish-cfo-linkedin-content`, hvis den findes, når Claus beder om nye artikler eller LinkedIn-opslag.
 - Udgiv aldrig et udkast uden Claus' udtrykkelige godkendelse.
 - Flere artikler på samme dag: styr rækkefølgen med `date: ÅÅÅÅ-MM-DD TT:MM:SS +0100` i front matter. Seneste klokkeslæt står øverst på forsiden. Klokkeslættet må ikke ligge i fremtiden, for så springer Jekyll artiklen over.
