@@ -4,6 +4,7 @@ title: "Når AI-agenten får sin egen mailadresse"
 description: "AI-agenter kan nu få egne mailadresser, og de første har haft bankkonti i et forsøg. Det rejser spørgsmål, som økonomifunktionen bør svare på i god tid."
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
 foto: "https://images.unsplash.com/photo-1575024357670-2b5164f470c3"
+image: "https://images.unsplash.com/photo-1575024357670-2b5164f470c3?auto=format&fit=crop&w=1200&h=630&q=80"
 ---
 
 I december begyndte OpenAI at give sine AI-agenter egne mailadresser. Man kan sende agenten en opgave, videresende en mail eller sætte den på cc, og den svarer fra sin egen adresse.

@@ -5,6 +5,7 @@ description: "Et AI-abonnement til en fast månedspris kan rumme forbrug for man
 date: 2026-12-22 18:02:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
 foto: "https://images.unsplash.com/photo-1571907483086-3c0ea40cc16d"
+image: "https://images.unsplash.com/photo-1571907483086-3c0ea40cc16d?auto=format&fit=crop&w=1200&h=630&q=80"
 ---
 
 AI kan købes på to måder. Som abonnement til en fast pris pr. bruger. Eller som forbrug, hvor man betaler for den tekst, modellen læser og skriver.

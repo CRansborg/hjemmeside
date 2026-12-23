@@ -5,6 +5,7 @@ description: "AI-udbyderne sælger ikke én model, men en hel prisliste. Mellem 
 date: 2026-12-22 18:01:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
 foto: "https://images.unsplash.com/photo-1762146828422-50a8bd416d3c"
+image: "https://images.unsplash.com/photo-1762146828422-50a8bd416d3c?auto=format&fit=crop&w=1200&h=630&q=80"
 ---
 
 Når vi siger "Claude" eller "ChatGPT", lyder det som ét produkt. Det er det ikke. Bag navnet ligger en familie af modeller med hver sin pris, og forskellen er større, end de fleste tror.

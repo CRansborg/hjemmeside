@@ -5,6 +5,7 @@ description: "De nyeste AI-modeller kan arbejde i timevis på én opgave og kont
 date: 2026-12-22 18:05:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
 foto: "https://images.unsplash.com/photo-1764307442837-84fef9ec1372"
+image: "https://images.unsplash.com/photo-1764307442837-84fef9ec1372?auto=format&fit=crop&w=1200&h=630&q=80"
 ---
 
 Indtil for nylig var AI noget, man stillede et spørgsmål og fik et svar fra. De nyeste modeller kan få en hel opgave om aftenen og arbejde på den, til man møder næste morgen.

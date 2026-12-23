@@ -5,6 +5,7 @@ description: "To målinger viser, hvor hurtigt AI-modellerne rykker. Begge tal e
 date: 2026-12-22 18:04:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
 foto: "https://images.unsplash.com/photo-1758873263563-5ba4aa330799"
+image: "https://images.unsplash.com/photo-1758873263563-5ba4aa330799?auto=format&fit=crop&w=1200&h=630&q=80"
 ---
 
 I oktober 2025 kunne den bedste AI-agent løse 2,5 % af en bunke rigtige freelanceopgaver så godt, at en kunde ville godtage dem. I november 2026 oplyste Anthropic, at deres topmodel klarer 41,3 % af de samme opgaver.

@@ -5,6 +5,7 @@ description: "Anthropic har interviewet 58 virksomheder om, hvor AI skaber værd
 date: 2026-12-22 18:00:00 +0100
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
 foto: "https://images.unsplash.com/photo-1431540015161-0bf868a2d407"
+image: "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=1200&h=630&q=80"
 ---
 
 Der kommer en ny og bedre AI-model omtrent hver måned. Senest lancerede Anthropic to nye den 21. december.

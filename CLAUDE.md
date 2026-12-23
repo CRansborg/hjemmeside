@@ -27,6 +27,7 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 - Logo: CR-monogrammet og navnet i sidens skrifttype (sidehoved, `assets/img/favicon.svg` og delingsbilledet). Den tegnede avatar `assets/img/avatar.jpg` er Claus' signatur i forfatterboksen under artikler (`_layouts/post.html`). Den bruges ikke som logo eller ikon.
 - Portræt: `assets/img/portraet.jpg` vises på `om/index.md` (felterne `foto` og `foto_alt`) og i "Om mig" på forsiden. Det er et udsnit. Originalen viser en skærm med resultat, cash flow og en risikoliste i baggrunden, og den del må ikke komme på siden (se Diskretion).
 - Delingsbillede til LinkedIn: `assets/img/deling.png` (1200 x 630), sat som standard via `defaults` i `_config.yml`.
+- Artikler med `foto` har også `image` med samme Unsplash-billede beskåret til 1200 x 630 (`?auto=format&fit=crop&w=1200&h=630&q=80`), så hvert LinkedIn-opslag får sit eget billede. Uden `image` bruges standardbilledet. Sæt begge felter, når en artikel udgives.
 - Datoer vises på dansk via `_includes/dato.html`. Læsetid beregnes ved 180 ord pr. minut.
 
 ## Artikler
