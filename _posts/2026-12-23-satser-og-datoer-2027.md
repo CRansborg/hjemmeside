@@ -3,6 +3,7 @@ layout: post
 title: "Satser og datoer 2027: det, økonomifunktionen skal rette 1. januar"
 description: "Revisionshusenes oversigter over satser og datoer er komplette. Her er udsnittet for en produktionsvirksomhed: det, der skal rettes i systemerne, datoerne, der afviger fra mønstret, og tre ting, tabellerne ikke viser."
 linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
+foto: "https://images.unsplash.com/photo-1783099779469-5b02ae272c09"
 ---
 
 Hvert år i december udgiver revisionshusene deres oversigter over næste års satser og datoer. De er grundige, og de er lange. Der er op mod 200 beløbsgrænser på skatteområdet.
