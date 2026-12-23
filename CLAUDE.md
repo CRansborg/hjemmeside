@@ -67,7 +67,7 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 - Nye artikler bør have et `foto`, når de udgives, så de får billede på forsiden.
 - Udkastet `_drafts/cfo-rollen-er-ikke-en-tal-rolle.md` afventer Claus' godkendelse.
 - LinkedIn-opslagene til de syv artikler fra 22. og 23. december 2026 er planlagt i Claus' LinkedIn: 23. december 2026 (satser) og 5., 7., 12., 14., 19. og 21. januar 2027 (natten, platform, ai-nu, fastpris, planen, tempo), alle kl. 15.30 og med de korte adresser. Teksterne står i Claude-dokumentet "LinkedIn-plan for mugar.dk: syv opslag". Indsæt opslagets link i artiklens `linkedin`-felt, når det er gået ud, og tjek tal og modelnavne i artiklen før hvert opslag i januar.
-- Artiklen om satser og datoer 2027 (udgivet 23. december 2026) mangler link i `linkedin`-feltet. Satserne er slået op samme dag. Selskabsskatten på 21,5 % var kun aftalt og ikke vedtaget, så ret artiklen, når lovforslaget er behandlet.
+- Artiklen om satser og datoer 2027 (udgivet 23. december 2026) blev delt på LinkedIn samme dag kl. 15.30, og linket står i `linkedin`-feltet. Opslagets link findes på Claus' aktivitetsside (`/in/ransborg/recent-activity/all/`) i adressen bag "Vis nøgletal" og har formen `https://www.linkedin.com/feed/update/urn:li:activity:<nummer>/`. Satserne er slået op 23. december. Selskabsskatten på 21,5 % var kun aftalt og ikke vedtaget, så ret artiklen, når lovforslaget er behandlet.
 - De seks artikler om AI-modellerne fra 22. december 2026 mangler link i `linkedin`-feltet, indtil Claus har delt dem på LinkedIn. Tal og modelnavne i dem bliver hurtigt gamle.
 - Teksten på `om/index.md` afventer Claus' gennemlæsning.
 - Overvej på sigt et domæne med Claus' navn, som headhuntere lettere finder.

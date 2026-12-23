@@ -2,7 +2,7 @@
 layout: post
 title: "Satser og datoer 2027: det, økonomifunktionen skal rette 1. januar"
 description: "Revisionshusenes oversigter over satser og datoer er komplette. Her er udsnittet for en produktionsvirksomhed: det, der skal rettes i systemerne, datoerne, der afviger fra mønstret, og tre ting, tabellerne ikke viser."
-linkedin: ""   # indsæt link til LinkedIn-opslaget, når artiklen er delt
+linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7541510492654051328/"
 foto: "https://images.unsplash.com/photo-1783099779469-5b02ae272c09"
 image: "https://images.unsplash.com/photo-1783099779469-5b02ae272c09?auto=format&fit=crop&w=1200&h=630&q=80"
 ---
