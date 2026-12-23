@@ -63,6 +63,7 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 - Nyhedsbrev og søgning fra designudkastet er ikke bygget, fordi de kræver en mailtjeneste og en søgefunktion.
 - Nye artikler bør have et `foto`, når de udgives, så de får billede på forsiden.
 - Udkastet `_drafts/cfo-rollen-er-ikke-en-tal-rolle.md` afventer Claus' godkendelse.
+- Udkastet `_drafts/satser-og-datoer-2027.md` afventer Claus' godkendelse. Satser og frister er slået op 23. december 2026 og skal tjekkes igen ved udgivelse. Det er den første artikel med tabeller.
 - De seks artikler om AI-modellerne fra 22. december 2026 mangler link i `linkedin`-feltet, indtil Claus har delt dem på LinkedIn. Tal og modelnavne i dem bliver hurtigt gamle.
 - Teksten på `om/index.md` afventer Claus' gennemlæsning.
 - Overvej på sigt et domæne med Claus' navn, som headhuntere lettere finder.

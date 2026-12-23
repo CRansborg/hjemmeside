@@ -207,6 +207,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; lett
   .section { padding-top: 36px; padding-bottom: 36px; }
   .lead { font-size: 18px; }
   .prose { font-size: 17px; }
+  .prose table { font-size: 14.5px; }
+  .prose th, .prose td { padding: 9px 6px; }
+  .prose th:first-child, .prose td:first-child { padding-left: 0; }
   .about, .page-head.with-foto { grid-template-columns: 1fr; }
   .about-foto { max-width: 260px; }
   .page-foto { max-width: 200px; }
