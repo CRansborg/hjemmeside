@@ -50,6 +50,7 @@ Personlig hjemmeside og blog for Claus S. Ransborg, CFO i en mellemstor dansk B2
 - Udgiv aldrig et udkast uden Claus' udtrykkelige godkendelse.
 - Flere artikler på samme dag: styr rækkefølgen med `date: ÅÅÅÅ-MM-DD TT:MM:SS +0100` i front matter. Seneste klokkeslæt står øverst på forsiden. Klokkeslættet må ikke ligge i fremtiden, for så springer Jekyll artiklen over.
 - Arbejdsgang: udgiv på hjemmesiden først, del derefter på LinkedIn med link, og indsæt LinkedIn-linket i artiklens `linkedin`-felt bagefter.
+- Korte adresser til LinkedIn: LinkedIn laver alle link over 26 tegn om til `lnkd.in`. Derfor har artikler, der deles, en kort adresse i mappen `kort/`, fx `kort/satser.md` med `permalink: /satser/` og `til: /artikler/2026/satser-og-datoer-2027/` (layout `videresend`, som sender læseren videre og låner artiklens titel, tekst og billede til LinkedIns kort). Navnet må højst være 9 tegn, så `https://mugar.dk/navn` holder sig på 26 tegn. I opslaget skrives adressen uden skråstreg til sidst. Findes: satser, natten, platform, ai-nu, fastpris, planen, tempo.
 
 ## Arbejdsgang ved ændringer
 

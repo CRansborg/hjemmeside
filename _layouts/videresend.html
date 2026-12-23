@@ -1,0 +1,32 @@
+{%- comment -%}
+  Kort adresse til en artikel, fx mugar.dk/satser. Siden sender læseren videre
+  til artiklen i feltet "til" og låner artiklens titel, tekst og billede,
+  så LinkedIn viser det rigtige kort, når den korte adresse deles.
+{%- endcomment -%}
+{%- assign maal = site.posts | where: "url", page.til | first -%}
+{%- assign titel = maal.title | default: site.title -%}
+{%- assign tekst = maal.description | default: site.description -%}
+{%- assign billede = maal.image | default: "/assets/img/deling.png" -%}
+{%- unless billede contains "://" -%}{%- assign billede = billede | absolute_url -%}{%- endunless -%}
+{%- assign adresse = page.til | absolute_url -%}
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<title>{{ titel | escape }}</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ adresse }}">
+<meta http-equiv="refresh" content="0; url={{ adresse }}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ titel | escape }}">
+<meta property="og:description" content="{{ tekst | strip_newlines | escape }}">
+<meta property="og:url" content="{{ adresse }}">
+<meta property="og:image" content="{{ billede | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<p>Artiklen ligger her: <a href="{{ adresse }}">{{ titel | escape }}</a></p>
+<script>location.replace("{{ adresse }}");</script>
+</body>
+</html>
